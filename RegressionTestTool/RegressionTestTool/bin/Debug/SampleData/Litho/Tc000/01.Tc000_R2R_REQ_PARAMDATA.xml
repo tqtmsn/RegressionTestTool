@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Message>
+  <Header>
+    <MESSAGENAME>R2R_REQ_PARAMDATA</MESSAGENAME>
+    <FROMSUBJECT>MES.TEST</FROMSUBJECT>
+    <TOSUBJECT>R2R.TEST</TOSUBJECT>
+    <TRANSACTIONID>TC000-0001</TRANSACTIONID>
+  </Header>
+  <Body />
+</Message>

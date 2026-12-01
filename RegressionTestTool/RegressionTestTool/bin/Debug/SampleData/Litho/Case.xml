@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cases>
+  <Case Name="Tc000" DataDir="Tc000" ConfigFile="CaseConfig.xml" />
+</Cases>

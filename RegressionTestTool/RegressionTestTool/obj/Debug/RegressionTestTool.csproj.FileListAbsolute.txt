@@ -1,0 +1,16 @@
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\RegressionTestTool.exe.config
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\RegressionTestTool.exe
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\RegressionTestTool.pdb
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\obj\Debug\RegressionTestTool.csproj.AssemblyReference.cache
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\obj\Debug\RegressionTestTool.csproj.CoreCompileInputs.cache
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\obj\Debug\RegressionTestTool.exe
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\obj\Debug\RegressionTestTool.pdb
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\TIBCO.Rendezvous.dll
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\obj\Debug\Regressi.747EA681.Up2Date
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\Oracle.ManagedDataAccess.dll
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\Case.xml
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\Tc000\00.Setup.sql
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\Tc000\01.Tc000_R2R_REQ_PARAMDATA.xml
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\Tc000\01.Tc000_R2R_RPY_PARAMDATA.txt
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\Tc000\CaseConfig.xml
+F:\wpfDemo\weMail\RegressionTestTool\RegressionTestTool\bin\Debug\SampleData\Litho\README_SAMPLE.txt
